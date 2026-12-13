@@ -25,7 +25,7 @@ A Python and Flask based GPS simulation and live navigation tracking system. The
 ### [Competitive Programming](https://github.com/YangShengWen-0505/CompetitiveProgramming)
 
 
-A collection of C++ solutions for CPE and UVA online judge problems. The repository is organized as a record of algorithm practice and problem-solving progress.
+A collection of C++ solutions for CPE and UVA online judge problems. The repository is organized as a record of problem-solving practice and progress.
 
 
 ## Competitions and Hackathons

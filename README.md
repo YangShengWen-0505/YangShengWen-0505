@@ -1,13 +1,13 @@
 # Yang Sheng-Wen
 
 
-Computer Science Student | Learning through projects, algorithms, and continuous improvement
+Computer Science Student | Learning through projects and continuous improvement
 
 
 ## Personal positioning
 
 
-I am a sophomore Computer Science student building a foundation in software development, algorithms, and system design. My current direction combines C++, Python, web development, backend systems, and practical software testing.
+I am a sophomore Computer Science student building a foundation in software development and system design. My current direction combines C++, Python, Flask, backend systems, and testing.
 
 
 I prefer learning by turning coursework and ideas into working projects. I use GitHub as a long-term portfolio and as a record of how my skills, projects, and engineering habits develop over time.

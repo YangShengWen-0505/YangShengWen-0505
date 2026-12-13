@@ -44,7 +44,7 @@ A collection of C++ solutions for CPE and UVA online judge problems. The reposit
 | Date | Certification or Training | Description | Evidence |
 | --- | --- | --- | --- |
 | June 6-7, 2026 | AI Digital Twin Training | Completed the AI Integration for Multi-Physics Digital Twin Talent Development Program, totaling 16 hours. | [Certificate](https://github.com/YangShengWen-0505/YangShengWen-0505/blob/main/certificates/ai-digital-twin-training-certificate.pdf) |
-| 2026 | Google AI for Generalists | Completed Google's AI for Generalists certificate as part of the 2026 Digital Talent Exploration Program. | [English certificate](https://github.com/YangShengWen-0505/YangShengWen-0505/blob/main/certificates/google-ai-for-generalists-english.png) / [Chinese certificate](https://github.com/YangShengWen-0505/YangShengWen-0505/blob/main/certificates/google-ai-for-generalists-chinese.png) |
+| August 2026 | Google AI for Generalists | Completed Google's AI for Generalists certificate as part of the 2026 Digital Talent Exploration Program. | [English certificate](https://github.com/YangShengWen-0505/YangShengWen-0505/blob/main/certificates/google-ai-for-generalists-english.png) / [Chinese certificate](https://github.com/YangShengWen-0505/YangShengWen-0505/blob/main/certificates/google-ai-for-generalists-chinese.png) |
 | October 2026 | CPE Advanced (TCPC) | Completed the CPE Advanced certification (TCPC) for competitive programming. | — |
 | June 2024 | APCS Pre-University Programming Test | Programming Implementation: Level 3 (highest level). | — |
 | November 2026 | APCS Pre-University Programming Test | Programming Concepts: Level 5 (highest level). | — |
